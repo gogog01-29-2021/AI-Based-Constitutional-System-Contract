@@ -25,3 +25,11 @@ Signature:  (pk, σ) over m                      |
    |    execute EVM, update StateDB
    v
 [New State S_{t+1}]  (balances, nonces, SBTs, permissions)
+
+
+vs
+```
+AI Constitutional law to coorperate to idea to make profit
+시스템 프롬프트를 쓰는가. 누가 권한 스키마를 정의하는가. 누가 예외를 허용
+
+```
